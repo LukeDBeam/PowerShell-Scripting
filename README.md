@@ -106,4 +106,4 @@ This project demonstrates local security-log analysis and does not claim an intr
 # Author
 
 ## Lucas D. Beames
-Cyber Security Scholar | Lifelong learner | SOC Analyst Novice
+Cyber Security Advocate | Lifelong learner | SOC Analyst Novice
